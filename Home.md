@@ -1,1 +1,3 @@
-Creating a Tipi that is more easily transportable
+**Creating a Tipi that is more easily transportable**
+
+Notes so far: 
