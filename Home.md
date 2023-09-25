@@ -21,23 +21,25 @@ Notes from meeting with Jordan:
 * Thermal stresses, shear stresses, etc.
 * Cost: ~$1300 for canvas, ~$200/pole
 * last for 40+ years
-* not all tipis are the same
-	*biggest: ceremonial- could fit a house inside! More oblong- probably 40 ft at widest
-	*smaller: 17 ft diameter
-	*20 ft typical, 25 ft huge
-	*10 ft diameter for small kids + dogs
-	*smoking meat tipis: short and squat
-	*poles about 5 m, height about 20 ft
-*People would probably still like tipi poles even though not authentic, "living culture"
-	*"If you're going to survive, you have to adapt."-Jordan
-	*where anthro-engineering piece comes in
-	*already using canvas instead of hides
-	*"cultures are not stagnant lines, nor should they be"
 
-*What would final end product be?
-*proof of concept suggesting there's more to be learned/explored, or one that says otherwise
-*range of good possibilities
-*project has life past this semester
-*give project to kids on reservation
+* not all tipis are the same
+	* biggest: ceremonial- could fit a house inside! More oblong- probably 40 ft at widest
+	* smaller: 17 ft diameter
+	* 20 ft typical, 25 ft huge
+	* 10 ft diameter for small kids + dogs
+	* smoking meat tipis: short and squat
+	* poles about 5 m, height about 20 ft
+
+* People would probably still like tipi poles even though not authentic, "living culture"
+	* "If you're going to survive, you have to adapt."-Jordan
+	* where anthro-engineering piece comes in
+	* already using canvas instead of hides
+	* "cultures are not stagnant lines, nor should they be"
+
+* What would final end product be?
+* proof of concept suggesting there's more to be learned/explored, or one that says otherwise
+* range of good possibilities
+* project has life past this semester
+* give project to kids on reservation
 
 
